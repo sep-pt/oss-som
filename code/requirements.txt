@@ -2,3 +2,6 @@ pydriller == 2.12
 rdflib == 7.6.0
 pygithub == 2.10.0
 python-dateutil == 2.9.0
+pandas == 3.1.2
+matplotlib == 3.11
+ipykernel == 7.4.0
